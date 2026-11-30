@@ -655,13 +655,18 @@ window.ULYTAU_SCHOOLS = {
         "kk": "Жезқазған қаласы",
         "ru": "город Жезказган"
       },
-      "cardImage": "",
-      "gallery": [],
+      "cardImage": "assets/ulytau-media/ulytau-zhezkazgan-28/facade-drive.webp",
+      "gallery": [
+        "assets/ulytau-media/ulytau-zhezkazgan-28/after-drive-16.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-28/after-drive-17.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-28/after-drive-18.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Жезқазған қаласы, Ержанов көшесі, 11",
         "ru": "Адрес: город Жезказган, ул. Ержанова, 11"
       },
-      "mapImage": "assets/ulytau-maps/zhezkazgan.png?v=2"
+      "mapImage": "assets/ulytau-maps/zhezkazgan.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhezkazgan-29",
