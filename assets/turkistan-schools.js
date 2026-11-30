@@ -260,8 +260,19 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/saryagash.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1P_8RbYqxHOrS6Vn5ZRLJhenCBuc6zO3-.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1kOHjtRat36-miS2lOQs-Z6A5InBXL72F.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1yX1sQR3iK21_Dd_vdZdd3IeDZj-EZmKQ.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1MZCd20uegEtCwoqtfaL5bwT5pZlQpLif.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/113wvdZu0ZjnpGql8O2KpPbeth1q3RCb8.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1aVzIxkJT4pg0rd3ddZX0lgmwR8ksH68-.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/18zKQ8S0O_nTHdZbVfC3qvi-Q7DoA_0E4.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1ESMiLaBQvjWt2ontYME6V5sfc29sy6RE.webp",
+        "assets/turkistan-school-media/turkistan-saryagash-6/after-drive-nov30/1eEAJan0EcrN5LyJiT4L7NBi7xeObj2fb.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-saryagash-7",
@@ -306,8 +317,32 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/baidibek.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/15d_8vQsnTxz8sHNqz2NMuTi3DTYh2Qwn.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1No7em2GniD1truML_q57kgvA_vwftxHA.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/10J5PKxAMPjncDAT4dZQvP9bhIziFlaHK.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1nw0t7n6LnZi06fIHEtMFPQwRQvugqV0H.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1PIw1GLedLmNpqpSTcGf9IOA558Oq4H7Q.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1PdkFYISvtPC_B16aX1uXRz7safbPNQr7.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1uUclBwwdLAQ2rhrlKUx9xwsblN4mSpF-.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1djCLSQQiUiohmW-7G1tC7qPJmHhhan6w.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1HjCeJtbhENi1M_fFptMbZFikGlyO5U8d.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1YAqlRR6SCiAdPSYjam8V4n7eIO7T7EZn.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1OghxGkd97SqEgvAKxEtWA-R6ImYShlOY.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1vyjOcVOwnRJve6w_v_UFAtM7k8Xpql_H.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1qcS20qf2_2X_sK2Im8uLqEPRbqXUlpyi.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1SQ7oHpk0M4ET8WT8M2BcnSVZRvSFk1k1.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1mQebk_OxU4ar2MQSq_4fWsf6Td3uCk2d.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1FEIA3ttKlr5Bgs3c2_0mzTK1nf285bPh.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1aIspTNSaZwFwpQ5pYJU1ZoVnQY4QaSHQ.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1b0Kq1MbFNeyXZqYt7mv3KdghqUlRy7bq.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1NE_xq8G67peTmpEjJitHpczZcb0DMm9f.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1V_wkbE8sS7RKx0SjK7zV1gVLN2NdmWcD.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1dUU0olZvM2BrfyexXkMMHLIO1aMQLqRi.webp",
+        "assets/turkistan-school-media/turkistan-baidibek-1/after-drive-nov30/1-VdZgSFQtV1AlqMBuFfPuwUqm5HAdCCx.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-baidibek-2",
@@ -720,8 +755,29 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/otyrar.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1SixNkQ7067WnBBnv4mxEIfd-yOP1JwHz.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1Gp-obAxaihntEvWcwyXcEaSt2v0z7nNu.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1PeB1syEAxPopO7nnn_gwVodNXHP-4n0j.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1vSwZXjmpCiRcpDWoSVcU1aABg7_yf2WV.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1lID8_ZL2hQoUIup_5t3008AKzKrkY-Jv.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1jGDL2_EhQrAJNiT5Ve3Fz0o-NXGi3xEu.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1tmlofhF-a86n_XfGKpQviauaYGFGoXDO.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/11Nrx2nRX_aFb-BdCF4UKhevhrs6iw6l1.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1AKIUT0z5bn9g9oKkGi8X7tPHXtvIKsnY.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1qYmwCSdCrcEdC2Fopa-W7r42xiOpP-36.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1OzTIQE2kvcWBfx138BPY4YE0O_xav9Kk.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1egcV6c9vX4owjOzHkDFIqh8jKKmUwPeC.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1ZZbjVj4JCi-j9_TOcWBELA99WtdBMi70.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1jyxB_wtbInMJbxZyLd0wH_Q5ewHbwzkN.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1sycQ2kJU71M9eLFmsXcOOVb235yAdoXV.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1D60ays8xjTFHFytxQZM8GhDq4FfXw0B4.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/18hydBQfeF3UbWsawPXo6ZO6E7poUMu46.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1y9UQ2lQSfqWwWoKkFwmKtPGLvphofPJa.webp",
+        "assets/turkistan-school-media/turkistan-otyrar-5/after-drive-nov30/1LNsuv-ethOTXZ9TFbT9QfuSB0H9aTrGJ.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-otyrar-6",
@@ -789,8 +845,30 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/sauran.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1iIyxD3T7jrZOAlNvVU4WWPvSr56Y6qff.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1aSYqAW4UTTxvCG2gHxsKXErcLa6SoaNk.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1QR-j0yCGVecL93nT8VggDZ9_a9wPAmzJ.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/10oy6aLsEN4-9Ag2IjU3nQ8OASXsUOyhD.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1aIeKskA7zhnNbBWlK7cgvB8N56DYCi7P.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1bj_1-DSWbSs7wTcu4ETAUZdxzmfUFClr.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1-Vu7-aIIUOh612gQa_4tMhXRy-sxCVvy.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1Lo91OYjMh_DPzMzv0zCmhhSfHF0tZWCw.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1u1tiTUxLtcr8FBuIVJoAWIRJNdwgl9C-.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1QdzGpiQuZqL9S4a_sXq8_313m1ysuiYK.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1bca07uL_7rhWZMPvh8PDLoMPoe0L8M6I.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1nP8KxaetEoMSqtN0z-ZwgMAM6oS6O5UN.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1LeWw7s0MJR_O28sCPakmyYq-uVx6h9Qq.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/13mpUvbbBY_tLd4rDm_2Wy0YsrDbYw3gH.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1qspwN0GmLqLpepimGLoSNRZHZ1EoS4Lt.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1onwisvjCNAR9mlhIWoKulE3L8diEuQUg.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1KpPq_wUIkRJKV5nXlhXIqNFcpom-_E6F.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/16PcLUdKd1kWY3LrBj4Ria9qTlnB_U041.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1CiWGnxEace0uqtTapCtP4b6_KJtmygrF.webp",
+        "assets/turkistan-school-media/turkistan-sauran-2/after-drive-nov30/1WcRQXUeXwtFuhygnd0vmOtQqMx9RRhPw.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-sauran-3",
@@ -937,8 +1015,24 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/sozak.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1Q9U_z1hbwmJ9RTEM2sDob4zHWLpAbLcP.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1W_Npwmze9HJ3Av9ynysrohehdoDak9SH.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/11egvve66iCcimsdmYNtAIGYSJJ5ALwb5.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1Z8deU1O_A6yj-1QGeJh0C1fAnTX9zMD0.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1oAswkwrxi4_SEDrRoDVhtnFlYdJVaL8g.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1AeoKfx8eEfntkWGQ9jOnrBRN9PPWIjRA.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1R2LF6w2VuwzsWxgOo956FBo9atAtRp5A.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1RDy01GeKh3-Rm6A5LeeLlHxkhGnxOdfO.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1OkBAuWjQSUvhoEiT8Ol_HPcVmzP7v6dk.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1EyTf0hQdjkK9zH2Nk_3XRBk0vka68B_X.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1nVVpbsBaPOVp2WCwF7Od1fMzRdUi1cJj.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1KgCuQkFd3_dDGKInpUHKgi-Et8jCJ-Lw.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1Czq-iw8nPlpOsX61-9EIIHqyk3pZtyce.webp",
+        "assets/turkistan-school-media/turkistan-sozak-3/after-drive-nov30/1OohNTmXO7dP04yuU18cShE3h2owuCrYv.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-sozak-4",
@@ -1190,8 +1284,22 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/tolebi.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1olR9QH-JGOvukTKlTGMVJxTlgzQNKP-R.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1-QxB5UWtUfkP5oLW6Eop9vbcFCSvnggs.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1gcXxPQdoyRqXRPb1cqrQRqoe3V_f855i.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/123djIeUlKnaV0OsW8IYy_gCkKGKEoqPY.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1FDffY1Uj7Y5J1b39aIEVarY4eh6qgiBi.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1RWUiVzwFPq1AJtP4OmctAotmAVlu_jvs.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1PGJ-9lKtbtfC7EQ5K71I6yONWUH8x18q.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1qBeTCU2rGg-fhveIc4j139Jrcw4QFTAw.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1BGL-GzGd0wKkVNJah9FpArSscHm2zo4h.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1Uxnt14o-wnJgjJX8M4Fw6x_9t4ejbxdn.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1vSQH7bp1k7aStnKDFMnNvqw2wKYyp28O.webp",
+        "assets/turkistan-school-media/turkistan-tolebi-1/after-drive-nov30/1D5sbefLuRj8d2-r_SYpYBULOs9EVuZlJ.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-tolebi-2",
@@ -1784,8 +1892,14 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/sairam.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-sairam-3/after-drive-nov30/1BqhEhLoyBlI3Y9lyTR0fHhBoV6ZPuheJ.webp",
+        "assets/turkistan-school-media/turkistan-sairam-3/after-drive-nov30/13Vvqu2r9UxjMKQXofc88xMgbZ14yADyb.webp",
+        "assets/turkistan-school-media/turkistan-sairam-3/after-drive-nov30/1bFqh-qxzo-zxiWkxLDHXvk9WJLiDtLMG.webp",
+        "assets/turkistan-school-media/turkistan-sairam-3/after-drive-nov30/13bxQYR3PYCOnV1NhIUqdpJaEnjN6N5t-.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-sairam-4",
@@ -1876,8 +1990,25 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/sairam.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1sULdA2y8Do6bikFyyoHfsNaqGCfqdrdo.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1cdGfpFq1S2RO4K7-sfWuB9HEayvtsHmo.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1cqroCty_ww1CdP7m1G9fUzZnfpYPHGcX.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1Jd98VmWCFNAKlYodWwVRPs4PdqdzFTBl.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1XqUEIM1vD23WGHQcb79a1EvdQT5AG9oP.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1OdwHG7B3uq45cOp-TY5unM4W6b5ZpQxk.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1z43fGf1D8kjxUoAj3K64_ajCi1mzF7C5.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1apXp4A2o-A9eyjf8_F4wD_HyhgRYUPJH.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1wl0VEUzEoUxfcLSIx-dCUxBRUODuk9lu.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1V2iu7y7vpnow40SdHrm7Iyjz0da-FAtQ.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1jvRDsOjJ755pu0SHPte29PjPjL6Cjugj.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1aLJu848i5f5WUNNr3LeGTHTqfwbj1Xvl.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/14v79y3gIsmvVjlW_rebMFpAkNO1aA-4x.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/1gpFV-1U0cNW_Yi2WO85lAI8W5P9c6akg.webp",
+        "assets/turkistan-school-media/turkistan-sairam-7/after-drive-nov30/18FgOvYllMOCx6zmFWstO1ZZFmnkbS-_3.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-keles-1",
