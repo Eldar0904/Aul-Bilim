@@ -1029,5 +1029,92 @@ window.AUL_BILIM_BEFORE_GALLERIES = {
     "assets/before-drive/turkistan-otyrar-6/1_cXtYt4gY7gyNdYUa5oS8awGWYRZmDkj.webp",
     "assets/before-drive/turkistan-otyrar-6/1rzpeoHZjlYf8BXneI06p1qZqJtrpzlSZ.webp",
     "assets/before-drive/turkistan-otyrar-6/1UR-55CSiv4MBEb18rUMajACUrC1y97QJ.webp"
+  ],
+  "turkistan-maktaaral-4": [
+    "assets/before-drive/turkistan-maktaaral-4/1_f4Z8p8oCFsHIIaoefMwZVcNkvTupzna.webp",
+    "assets/before-drive/turkistan-maktaaral-4/1O1ZTR_OyhrPAzzzFVcq8OUK8tzuYp7qS.webp",
+    "assets/before-drive/turkistan-maktaaral-4/1cJqSun9YBQu4xEHGetXEIauCBL4XFizf.webp"
+  ],
+  "turkistan-keles-5": [
+    "assets/before-drive/turkistan-keles-5/1WJb6wCGMwqTk6K1GDYMwv9Ow62Ug3pls.webp",
+    "assets/before-drive/turkistan-keles-5/1M9lA6-1OqF7H5mKM5XFklFZ7Q0KO-l_b.webp",
+    "assets/before-drive/turkistan-keles-5/1OAfxFxcTlC4lVwilxqAs2b9b1O1tt_J0.webp",
+    "assets/before-drive/turkistan-keles-5/1e-t4jVmB1D-6fENjmqmSEk-wbskBiF3h.webp",
+    "assets/before-drive/turkistan-keles-5/1npctVNhupxCYDkjvM55WgDPWVBp9uBmK.webp",
+    "assets/before-drive/turkistan-keles-5/1kHtoG0wIlG5eZ8KRHuIBGQYqV4S7oXnb.webp"
+  ],
+  "turkistan-sairam-1": [
+    "assets/before-drive/turkistan-sairam-1/10uWu7w7xWr5ofzWO-diHPQBPpU3oalqI.webp",
+    "assets/before-drive/turkistan-sairam-1/1hF8Athe1iKr54_YTvjNYMAlSZc1TnBjz.webp",
+    "assets/before-drive/turkistan-sairam-1/1H65Dpx9_Sb8PZdXQnlYizEFkVGnj6gmr.webp",
+    "assets/before-drive/turkistan-sairam-1/1FOtmNxLqiDTyXtVi7EYPUTRKBNu8krpB.webp",
+    "assets/before-drive/turkistan-sairam-1/1QDXr5d7q0X9mSHZyDviAqvQb8_r3CBdJ.webp",
+    "assets/before-drive/turkistan-sairam-1/1r7FGghOJiyffb9l4rfCqEKIPZrdP2kP9.webp",
+    "assets/before-drive/turkistan-sairam-1/1EoHzsowSxZ0ZqmDOHyMbGO1JU7CiocKg.webp",
+    "assets/before-drive/turkistan-sairam-1/1AvioZtqBIMkUC43ZHykTy3219f5gwHmn.webp",
+    "assets/before-drive/turkistan-sairam-1/1JIMZf__kAQpNV6zhfg6N-Fb5CGFCw9Tc.webp",
+    "assets/before-drive/turkistan-sairam-1/1Eq6ymn5EhxAn4NE0Iw5noVOHyN5xbAEe.webp",
+    "assets/before-drive/turkistan-sairam-1/1JwpwocFPwr6q5AdDu4xFtFmAkdKOKg9V.webp",
+    "assets/before-drive/turkistan-sairam-1/1BcTTAewU0D5BtiUjKpfsamGd5Da7kTbW.webp"
+  ],
+  "turkistan-shardara-3": [
+    "assets/before-drive/turkistan-shardara-3/1R8dLjtfVPiYMyHZVth36O5QWiwwQaqti.webp",
+    "assets/before-drive/turkistan-shardara-3/14mqJbQqk1f5lGwQTftzxpvhPNHYPtgmw.webp",
+    "assets/before-drive/turkistan-shardara-3/1r-pL3ukRatOnSg6BgiXM7fYfr8szkSpY.webp",
+    "assets/before-drive/turkistan-shardara-3/1-2mJCmBPCMxwwdmeRrH_3OxBkCOCjyxk.webp",
+    "assets/before-drive/turkistan-shardara-3/1JOKUkwPG3O-MPmuHjHxNzrBzabtDzzLn.webp",
+    "assets/before-drive/turkistan-shardara-3/1tzqc7Rjy9cxFgmKL5tnFhFCRv18wcvS8.webp",
+    "assets/before-drive/turkistan-shardara-3/1JbPhzdPHqZ1CV10YnILeHdQ_t_YH5Hqk.webp",
+    "assets/before-drive/turkistan-shardara-3/1BJC-vtym2EUYUr2SG_nAKZxyaOgrsS-N.webp",
+    "assets/before-drive/turkistan-shardara-3/1DDWsFL4oIOthkSHzA4oflkCcK7HS2txN.webp",
+    "assets/before-drive/turkistan-shardara-3/1NUKR5aZl5MLEBXCHJegRhTldUlZ5J9wC.webp",
+    "assets/before-drive/turkistan-shardara-3/1b08Cze-M23lW1eCt99r8guOmT5vevzyW.webp",
+    "assets/before-drive/turkistan-shardara-3/18f29CJGh3eMWYtpxUykDd8stFzeaowDi.webp",
+    "assets/before-drive/turkistan-shardara-3/1H-qAQErQeJG8Pj6ypJSYCMH727_bgQ60.webp",
+    "assets/before-drive/turkistan-shardara-3/1SoODl9jGB_fkyRM6E9miBMIkQVe7MdEF.webp",
+    "assets/before-drive/turkistan-shardara-3/1ArAL5P6jELRddbj0E4zwIm25ktsvyW02.webp",
+    "assets/before-drive/turkistan-shardara-3/1c93iLkay-xCV7fTSF1zoGOACZxImglvx.webp",
+    "assets/before-drive/turkistan-shardara-3/1IR1_RwIYJ6WCcy5Y21ZDKPhQnBCM8Urg.webp",
+    "assets/before-drive/turkistan-shardara-3/1-PL50OaPs1MA70dsveelS8gs00ubB2AM.webp",
+    "assets/before-drive/turkistan-shardara-3/129by9-F5RBjOMd2PY_SNK_ggfdzo4Sts.webp",
+    "assets/before-drive/turkistan-shardara-3/16lkoNyHsdXJjNjzUTY5mD88f9hc8w8g2.webp"
+  ],
+  "turkistan-tulkibas-3": [
+    "assets/before-drive/turkistan-tulkibas-3/1Zkm7Ijfmg0Qo6FKH2ta0j_Uh2eGGiNsO.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1p6C6asnYOZafCJsATMGPGWO3DUKP7YEA.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1vf9m_uY4ZwlkvH9wEev3s5Z-f1Bo_CYo.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1wXaY2aE58NXdcn2tDz0zZ8Rg-MXnUzw9.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1hgd7vlN7C0rVsdjy2n_Neb8r4NAljbVQ.webp",
+    "assets/before-drive/turkistan-tulkibas-3/103pgFSiKJvScl5GwXO9rCz4wV2G5feTA.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1OZlR7-43VTHRQZ6rr1C-7Dw05Fm8Rt_X.webp",
+    "assets/before-drive/turkistan-tulkibas-3/1i9QLsWlapHQirL46ZcrS2DC0MZQI0DCg.webp"
+  ],
+  "turkistan-tulkibas-2": [
+    "assets/before-drive/turkistan-tulkibas-2/1vDM7f68NqUUEIp6rGqD-uMcQTsswPJYG.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1Epbrqqm3Vi_S9O2P5i49EmQtJmWD7ATd.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1NLukIO5rhvvTgiJNp7cx0v6Hu-1yev-5.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1kkx8-thiA_OiP0BJ2a_DVvDayH8NJDyH.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1_E02QK3lspi4_eOR8dO9GkV5EqFTRlQM.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1_VJijALH-1pwIAp1GcESSvZLXDvqs4i_.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1LWlqMI4M7FU4PS8DHbsU1S-lNHawQQ_h.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1cf-eIgpVBFvBMMhZOEbO9EIj_iKmxzee.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1a6iLoIZnZKoSPf9tKyJz0Je13oiOIumY.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1Z1KytCRIyiO1IuJS-XAwBjWYcP7c35k8.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1xrc-3jVCr-g7MI0EWSAl3-m4qKvyJ4ar.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1XgfFKtuK-OkDt23Jhu3_wIHUevKAxsD7.webp",
+    "assets/before-drive/turkistan-tulkibas-2/1UgYb6W_sT0NJBh1y-o-mDGF7ABZJHpB_.webp",
+    "assets/before-drive/turkistan-tulkibas-2/18-vJIa43PZe0X71a-JHA_lDzAP9WZXok.webp",
+    "assets/before-drive/turkistan-tulkibas-2/12LS__vaA3xFpOSG-tqmJgEsVXlxVocbu.webp"
+  ],
+  "turkistan-otyrar-5": [
+    "assets/before-drive/turkistan-otyrar-5/1UIdBA2fmU5lBOPRtF0aFaCM1pEG6sgk_.webp",
+    "assets/before-drive/turkistan-otyrar-5/19_Pi0ilGIJP9Gvsh8V7zonzE_YTsDO9j.webp"
+  ],
+  "turkistan-otyrar-3": [
+    "assets/before-drive/turkistan-otyrar-3/1wLYvIrGKmvkOnZONHR4-xStUYjF9bubV.webp",
+    "assets/before-drive/turkistan-otyrar-3/1oWLZKWfVb7abr55a2MQEUhN7505cDCh8.webp",
+    "assets/before-drive/turkistan-otyrar-3/116Upaow5tFoNomIcVtHic43aHS2OhVp3.webp",
+    "assets/before-drive/turkistan-otyrar-3/18gmpnR6PwUZKUDAFKkdV3jdD01Py77-v.webp",
+    "assets/before-drive/turkistan-otyrar-3/1bykR-TxgmrqqUW40CxjsGulXMVTF_v4a.webp"
   ]
 };
