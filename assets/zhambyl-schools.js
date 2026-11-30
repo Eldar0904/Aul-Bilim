@@ -1107,7 +1107,23 @@ window.ZHAMBYL_SCHOOLS = {
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/a5a8043e-3753-406f-89c1-a6fa178b57a3.webp",
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/864059e7-14ef-4172-952f-59a9b4ec3952.webp",
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/e08fd958-e88b-4efa-9851-afc1e1c0dda5.webp"
-      ]
+      ],
+      "gallery": [
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/2.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/3.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/6.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/7.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/9.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/10.webp",
+        "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/11.webp"
+      ],
+      "galleryFromBatch": true,
+      "previousGallery": [
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/a5a8043e-3753-406f-89c1-a6fa178b57a3.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/864059e7-14ef-4172-952f-59a9b4ec3952.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/e08fd958-e88b-4efa-9851-afc1e1c0dda5.webp"
+      ],
+      "cardImage": "assets/jambyl-school-media/jambyl-zhualy-fhb-4/after-drive-nov30/facade.webp"
     },
     {
       "id": "jambyl-zhualy-fhb-5",
