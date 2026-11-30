@@ -1846,7 +1846,22 @@ window.ZHAMBYL_SCHOOLS = {
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/43460c51-1b72-416b-bda5-8e2e6cfd8a24.webp",
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/9d2c2aeb-0470-488c-a36d-5dccc21f3e2f.webp"
       ],
-      "showFacadeWithoutGallery": true
+      "showFacadeWithoutGallery": true,
+      "gallery": [
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/1wYRQ1qLXgfY4MsE4GKvSwwgtXQVDtMIf.webp",
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/15Bq-07in_xVh58frNJ_lKA2TB3jpB8Ot.webp",
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/1TzKSRiZZc3mQG0p82UxkdRfp09g5klYC.webp",
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/1RQPWKzBwbmV1zUsb8mExWhODqw5huwwa.webp",
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/1qQnF_TaKMBZ9ZAf7VFQ9Jbew43B31oiV.webp",
+        "assets/jambyl-school-media/jambyl-korday-fhb-4/after-drive-confirmed/1gtchKgzzi8YVfxpwW6ugMY0dPq5cOLUT.webp"
+      ],
+      "galleryFromBatch": true,
+      "previousGallery": [
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/bc7da38b-65fd-4f09-908a-734c3eb89b5f.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/6954ad46-a697-461b-ab46-fed415fb7c75.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/43460c51-1b72-416b-bda5-8e2e6cfd8a24.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/9d2c2aeb-0470-488c-a36d-5dccc21f3e2f.webp"
+      ]
     },
     {
       "id": "jambyl-korday-fhb-5",
@@ -2122,7 +2137,25 @@ window.ZHAMBYL_SCHOOLS = {
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/de87fc78-6f67-4179-9913-ab0f330f3a63.webp",
         "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/e74d094e-6f97-43e1-8191-661e581b6b9e.webp"
       ],
-      "showFacadeWithoutGallery": true
+      "showFacadeWithoutGallery": true,
+      "gallery": [
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1yVMJtwXyVsM9kCIwxp9I-s3v7NLdAgSQ.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1a5lwOHCQZiQYpzTgmMZzeDAGIcbbqQSk.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/19JiIiaXNpH7wGjwpitWn3NYEJtFP-kdX.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1SqMvYb6o832pO0yxFnSu6EPl9Muf7-0J.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1M8sBRi7uhJyFgDDaddMHu8IrhKnl771b.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1O3gVh_2DF9im1o3a-2e2IUScBZw69n8y.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1sRnQEerdHyftpt67e11wuTxXPRRKKqHt.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1xzD_B6p_p_620tnXojruovGCnD-k-YhQ.webp",
+        "assets/jambyl-school-media/jambyl-moyynkum-fhb-4/after-drive-confirmed/1zXbrdlOdVR6K7LZl6UIIhfHid4qN6TNW.webp"
+      ],
+      "galleryFromBatch": true,
+      "previousGallery": [
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/bc9e8bf0-770b-4edf-b6de-da948406e144.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/4960ef55-f589-4cb2-b2de-f480f7466018.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/de87fc78-6f67-4179-9913-ab0f330f3a63.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/jambyl/jambyl-baizak-mksh-2/e74d094e-6f97-43e1-8191-661e581b6b9e.webp"
+      ]
     },
     {
       "id": "jambyl-moyynkum-fhb-5",
