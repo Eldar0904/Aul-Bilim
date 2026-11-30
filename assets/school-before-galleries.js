@@ -1116,5 +1116,127 @@ window.AUL_BILIM_BEFORE_GALLERIES = {
     "assets/before-drive/turkistan-otyrar-3/116Upaow5tFoNomIcVtHic43aHS2OhVp3.webp",
     "assets/before-drive/turkistan-otyrar-3/18gmpnR6PwUZKUDAFKkdV3jdD01Py77-v.webp",
     "assets/before-drive/turkistan-otyrar-3/1bykR-TxgmrqqUW40CxjsGulXMVTF_v4a.webp"
+  ],
+  "ulytau-zhezkazgan-27": [
+    "assets/before-drive/ulytau-zhezkazgan-27/drive-0.webp",
+    "assets/before-drive/ulytau-zhezkazgan-27/drive-1.webp",
+    "assets/before-drive/ulytau-zhezkazgan-27/drive-2.webp",
+    "assets/before-drive/ulytau-zhezkazgan-27/drive-3.webp"
+  ],
+  "ulytau-zhezkazgan-29": [
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-4.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-5.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-6.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-7.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-8.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-9.webp",
+    "assets/before-drive/ulytau-zhezkazgan-29/drive-10.webp"
+  ],
+  "ulytau-zhezkazgan-26": [
+    "assets/before-drive/ulytau-zhezkazgan-26/drive-11.webp",
+    "assets/before-drive/ulytau-zhezkazgan-26/drive-12.webp",
+    "assets/before-drive/ulytau-zhezkazgan-26/drive-13.webp",
+    "assets/before-drive/ulytau-zhezkazgan-26/drive-14.webp"
+  ],
+  "ulytau-zhezkazgan-28": [
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-15.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-16.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-17.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-18.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-19.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-20.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-21.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-22.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-23.webp",
+    "assets/before-drive/ulytau-zhezkazgan-28/drive-24.webp"
+  ],
+  "ulytau-karazhal-21": [
+    "assets/before-drive/ulytau-karazhal-21/drive-25.webp",
+    "assets/before-drive/ulytau-karazhal-21/drive-26.webp",
+    "assets/before-drive/ulytau-karazhal-21/drive-27.webp",
+    "assets/before-drive/ulytau-karazhal-21/drive-28.webp",
+    "assets/before-drive/ulytau-karazhal-21/drive-29.webp",
+    "assets/before-drive/ulytau-karazhal-21/drive-30.webp"
+  ],
+  "ulytau-karazhal-22": [
+    "assets/before-drive/ulytau-karazhal-22/drive-31.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-32.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-33.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-34.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-35.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-36.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-37.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-38.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-39.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-40.webp",
+    "assets/before-drive/ulytau-karazhal-22/drive-41.webp"
+  ],
+  "ulytau-karazhal-23": [
+    "assets/before-drive/ulytau-karazhal-23/drive-42.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-43.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-44.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-45.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-46.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-47.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-48.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-49.webp",
+    "assets/before-drive/ulytau-karazhal-23/drive-50.webp"
+  ],
+  "ulytau-zhanaarka-15": [
+    "assets/before-drive/ulytau-zhanaarka-15/drive-51.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-52.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-53.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-54.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-55.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-56.webp",
+    "assets/before-drive/ulytau-zhanaarka-15/drive-57.webp"
+  ],
+  "ulytau-zhanaarka-10": [
+    "assets/before-drive/ulytau-zhanaarka-10/drive-58.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-59.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-60.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-61.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-62.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-63.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-87.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-88.webp",
+    "assets/before-drive/ulytau-zhanaarka-10/drive-89.webp"
+  ],
+  "ulytau-satpayev-4": [
+    "assets/before-drive/ulytau-satpayev-4/drive-64.webp",
+    "assets/before-drive/ulytau-satpayev-4/drive-65.webp",
+    "assets/before-drive/ulytau-satpayev-4/drive-66.webp",
+    "assets/before-drive/ulytau-satpayev-4/drive-67.webp",
+    "assets/before-drive/ulytau-satpayev-4/drive-68.webp"
+  ],
+  "ulytau-satpayev-5": [
+    "assets/before-drive/ulytau-satpayev-5/drive-69.webp",
+    "assets/before-drive/ulytau-satpayev-5/drive-70.webp",
+    "assets/before-drive/ulytau-satpayev-5/drive-71.webp"
+  ],
+  "ulytau-satpayev-3": [
+    "assets/before-drive/ulytau-satpayev-3/drive-72.webp",
+    "assets/before-drive/ulytau-satpayev-3/drive-73.webp",
+    "assets/before-drive/ulytau-satpayev-3/drive-74.webp"
+  ],
+  "ulytau-satpayev-9": [
+    "assets/before-drive/ulytau-satpayev-9/drive-75.webp",
+    "assets/before-drive/ulytau-satpayev-9/drive-76.webp",
+    "assets/before-drive/ulytau-satpayev-9/drive-77.webp"
+  ],
+  "ulytau-satpayev-6": [
+    "assets/before-drive/ulytau-satpayev-6/drive-78.webp",
+    "assets/before-drive/ulytau-satpayev-6/drive-79.webp",
+    "assets/before-drive/ulytau-satpayev-6/drive-80.webp",
+    "assets/before-drive/ulytau-satpayev-6/drive-81.webp"
+  ],
+  "ulytau-satpayev-1": [
+    "assets/before-drive/ulytau-satpayev-1/drive-82.webp",
+    "assets/before-drive/ulytau-satpayev-1/drive-83.webp",
+    "assets/before-drive/ulytau-satpayev-1/drive-84.webp",
+    "assets/before-drive/ulytau-satpayev-1/drive-85.webp"
+  ],
+  "ulytau-satpayev-2": [
+    "assets/before-drive/ulytau-satpayev-2/drive-86.webp"
   ]
 };
