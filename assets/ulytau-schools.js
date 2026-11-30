@@ -54,13 +54,16 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-satpayev-1/classroom-04.webp",
         "assets/ulytau-media/ulytau-satpayev-1/classroom-05.webp",
         "assets/ulytau-media/ulytau-satpayev-1/classroom-06.webp",
-        "assets/ulytau-media/ulytau-satpayev-1/classroom-07.webp"
+        "assets/ulytau-media/ulytau-satpayev-1/classroom-07.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-dec/76.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-dec/78.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Мәңгілік ел көшесі, 11А",
         "ru": "Адрес: город Сатпаев, ул. Мәңгілік ел, 11А"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-2",
@@ -261,13 +264,16 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-zhanaarka-10/classroom-07.webp",
         "assets/ulytau-media/ulytau-zhanaarka-10/classroom-08.webp",
         "assets/ulytau-media/ulytau-zhanaarka-10/classroom-09.webp",
-        "assets/ulytau-media/ulytau-zhanaarka-10/classroom-10.webp"
+        "assets/ulytau-media/ulytau-zhanaarka-10/classroom-10.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-10/after-drive-dec/65.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-10/after-drive-dec/70.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Жаңаарқа ауданы, Жаңаарқа кенті, Байдалы би көшесі, 11/2",
         "ru": "Адрес: Жанааркинский район, пос. Жанаарка, ул. Байдалы би, 11/2"
       },
-      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4"
+      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhanaarka-11",
@@ -419,13 +425,17 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-zhanaarka-17/classroom-08.webp",
         "assets/ulytau-media/ulytau-zhanaarka-17/classroom-09.webp",
         "assets/ulytau-media/ulytau-zhanaarka-17/classroom-10.webp",
-        "assets/ulytau-media/ulytau-zhanaarka-17/classroom-11.webp"
+        "assets/ulytau-media/ulytau-zhanaarka-17/classroom-11.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-17/after-drive-dec/1.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-17/after-drive-dec/12.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-17/after-drive-dec/13.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Жаңаарқа ауданы, Ералиев ауылы, Мектеп көшесі, 13",
         "ru": "Адрес: Жанааркинский район, с. Ералиев, ул. Мектеп, 13"
       },
-      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4"
+      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhanaarka-18",
@@ -562,13 +572,23 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-zhezkazgan-24/classroom-10.webp",
         "assets/ulytau-media/ulytau-zhezkazgan-24/classroom-11.webp",
         "assets/ulytau-media/ulytau-zhezkazgan-24/classroom-12.webp",
-        "assets/ulytau-media/ulytau-zhezkazgan-24/classroom-13.webp"
+        "assets/ulytau-media/ulytau-zhezkazgan-24/classroom-13.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/198.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/199.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/200.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/201.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/202.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/203.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/204.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/205.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-24/after-drive-dec/206.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Жезқазған қаласы, Кеңгір ауылы, Ы. Алтынсарин көшесі, 2",
         "ru": "Адрес: город Жезказган, с. Кенгир, ул. Ы. Алтынсарина, 2"
       },
-      "mapImage": "assets/ulytau-maps/zhezkazgan.png?v=2"
+      "mapImage": "assets/ulytau-maps/zhezkazgan.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhezkazgan-25",
