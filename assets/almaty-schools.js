@@ -860,7 +860,26 @@ window.ALMATY_SCHOOLS = {
         "kk": "Мекенжайы: Алматы облысы, Талғар ауданы, Талғар қаласы, Павлов көшесі, 1",
         "ru": "Адрес: Алматы облысы, Талғар ауданы, Талғар қаласы, Павлов көшесі, 1"
       },
-      "image": "assets/optimized/home-fitout-classroom.jpg"
+      "image": "assets/optimized/home-fitout-classroom.jpg",
+      "gallery": [
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/0.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/1.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/2.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/3.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/4.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/5.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/6.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/7.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/8.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/9.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/10.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/11.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/12.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/13.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/14.webp",
+        "assets/almaty-media/almaty-talgar-2/after-drive-20261208/15.webp"
+      ],
+      "galleryFromBatch": true
     },
     {
       "id": "almaty-talgar-3",
