@@ -56,7 +56,11 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-satpayev-1/classroom-06.webp",
         "assets/ulytau-media/ulytau-satpayev-1/classroom-07.webp",
         "assets/ulytau-media/ulytau-satpayev-1/after-drive-dec/76.webp",
-        "assets/ulytau-media/ulytau-satpayev-1/after-drive-dec/78.webp"
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-dec/78.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-20261208/44.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-20261208/45.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-20261208/46.webp",
+        "assets/ulytau-media/ulytau-satpayev-1/after-drive-20261208/47.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Мәңгілік ел көшесі, 11А",
@@ -75,12 +79,26 @@ window.ULYTAU_SCHOOLS = {
         "ru": "город Сатпаев"
       },
       "cardImage": "",
-      "gallery": [],
+      "gallery": [
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/16.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/17.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/18.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/19.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/20.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/21.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/22.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/23.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/24.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/25.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/26.webp",
+        "assets/ulytau-media/ulytau-satpayev-2/after-drive-20261208/27.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Наурыз көшесі, 144",
         "ru": "Адрес: город Сатпаев, ул. Наурыз, 144"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-3",
@@ -91,13 +109,21 @@ window.ULYTAU_SCHOOLS = {
         "kk": "Сәтбаев қаласы",
         "ru": "город Сатпаев"
       },
-      "cardImage": "",
-      "gallery": [],
+      "cardImage": "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/facade.webp",
+      "gallery": [
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/9.webp",
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/10.webp",
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/11.webp",
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/12.webp",
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/13.webp",
+        "assets/ulytau-media/ulytau-satpayev-3/after-drive-20261208/14.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Сәтбаев даңғылы, 114А",
         "ru": "Адрес: город Сатпаев, пр. Сатпаева, 114А"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-4",
@@ -146,13 +172,16 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-satpayev-5/classroom-06.webp",
         "assets/ulytau-media/ulytau-satpayev-5/classroom-07.webp",
         "assets/ulytau-media/ulytau-satpayev-5/classroom-08.webp",
-        "assets/ulytau-media/ulytau-satpayev-5/classroom-09.webp"
+        "assets/ulytau-media/ulytau-satpayev-5/classroom-09.webp",
+        "assets/ulytau-media/ulytau-satpayev-5/after-drive-20261208/30.webp",
+        "assets/ulytau-media/ulytau-satpayev-5/after-drive-20261208/31.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Сәтбаев даңғылы, 139",
         "ru": "Адрес: город Сатпаев, пр. Сатпаева, 139"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-6",
@@ -167,13 +196,22 @@ window.ULYTAU_SCHOOLS = {
       "gallery": [
         "assets/ulytau-media/ulytau-satpayev-6/classroom-01.webp",
         "assets/ulytau-media/ulytau-satpayev-6/classroom-02.webp",
-        "assets/ulytau-media/ulytau-satpayev-6/classroom-03.webp"
+        "assets/ulytau-media/ulytau-satpayev-6/classroom-03.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/1.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/2.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/3.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/4.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/5.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/6.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/7.webp",
+        "assets/ulytau-media/ulytau-satpayev-6/after-drive-20261208/8.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Наурыз көшесі, 5",
         "ru": "Адрес: город Сатпаев, ул. Наурыз, 5"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-7",
@@ -202,12 +240,24 @@ window.ULYTAU_SCHOOLS = {
         "ru": "город Сатпаев"
       },
       "cardImage": "",
-      "gallery": [],
+      "gallery": [
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/33.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/34.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/35.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/36.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/37.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/38.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/39.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/40.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/41.webp",
+        "assets/ulytau-media/ulytau-satpayev-8/after-drive-20261208/42.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Сәтбаев қаласы, Мәңгілік ел көшесі, 12А",
         "ru": "Адрес: город Сатпаев, ул. Мәңгілік ел, 12А"
       },
-      "mapImage": "assets/ulytau-maps/satpayev.png?v=2"
+      "mapImage": "assets/ulytau-maps/satpayev.png?v=2",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-satpayev-9",
@@ -338,13 +388,29 @@ window.ULYTAU_SCHOOLS = {
         "kk": "Жаңаарқа ауданы",
         "ru": "Жанааркинский район"
       },
-      "cardImage": "",
-      "gallery": [],
+      "cardImage": "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/facade.webp",
+      "gallery": [
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/57.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/58.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/59.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/60.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/61.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/62.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/63.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/64.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/65.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/66.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/67.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/68.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/69.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-13/after-drive-20261208/70.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Жаңаарқа ауданы, Жаңаарқа кенті, Абай көшесі, 35/1",
         "ru": "Адрес: Жанааркинский район, пос. Жанаарка, ул. Абая, 35/1"
       },
-      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4"
+      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhanaarka-14",
@@ -356,12 +422,17 @@ window.ULYTAU_SCHOOLS = {
         "ru": "Жанааркинский район"
       },
       "cardImage": "assets/ulytau-media/ulytau-zhanaarka-14/facade.webp",
-      "gallery": [],
+      "gallery": [
+        "assets/ulytau-media/ulytau-zhanaarka-14/after-drive-20261208/71.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-14/after-drive-20261208/74.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-14/after-drive-20261208/76.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Жаңаарқа ауданы, Түгіскен ауылы, Ыдырыс Жұмабеков көшесі, 18",
         "ru": "Адрес: Жанааркинский район, с. Тугискен, ул. Ыдырыса Жумабекова, 18"
       },
-      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4"
+      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhanaarka-15",
@@ -507,13 +578,24 @@ window.ULYTAU_SCHOOLS = {
         "ru": "город Каражал"
       },
       "cardImage": "assets/ulytau-media/ulytau-karazhal-21/facade.webp",
-      "gallery": [],
+      "gallery": [
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/48.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/49.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/50.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/51.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/52.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/53.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/54.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/55.webp",
+        "assets/ulytau-media/ulytau-karazhal-21/after-drive-20261208/56.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Қаражал қаласы, Абай көшесі, 11",
         "ru": "Адрес: город Каражал, ул. Абая, 11"
       },
       "mapImage": "assets/ulytau-maps/karazhal.png?v=2",
-      "showFacadeWithoutGallery": true
+      "showFacadeWithoutGallery": true,
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-karazhal-22",
@@ -629,13 +711,21 @@ window.ULYTAU_SCHOOLS = {
         "ru": "город Жезказган"
       },
       "cardImage": "assets/ulytau-media/ulytau-zhezkazgan-26/facade.webp",
-      "gallery": [],
+      "gallery": [
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/78.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/79.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/80.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/81.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/82.webp",
+        "assets/ulytau-media/ulytau-zhezkazgan-26/after-drive-20261208/83.webp"
+      ],
       "desc": {
         "kk": "Мекенжайы: Жезқазған қаласы, Жанасов көшесі, 15",
         "ru": "Адрес: город Жезказган, ул. Жанасова, 15"
       },
       "mapImage": "assets/ulytau-maps/zhezkazgan.png?v=2",
-      "showFacadeWithoutGallery": true
+      "showFacadeWithoutGallery": true,
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-zhezkazgan-27",
