@@ -542,13 +542,18 @@ window.ULYTAU_SCHOOLS = {
         "assets/ulytau-media/ulytau-zhanaarka-19/classroom-04.webp",
         "assets/ulytau-media/ulytau-zhanaarka-19/classroom-05.webp",
         "assets/ulytau-media/ulytau-zhanaarka-19/classroom-06.webp",
-        "assets/ulytau-media/ulytau-zhanaarka-19/classroom-07.webp"
+        "assets/ulytau-media/ulytau-zhanaarka-19/classroom-07.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-19/after-drive-20261209/17.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-19/after-drive-20261209/18.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-19/after-drive-20261209/19.webp",
+        "assets/ulytau-media/ulytau-zhanaarka-19/after-drive-20261209/20.webp"
       ],
       "desc": {
         "kk": "Мекенжайы: Жаңаарқа ауданы, Талдыбұлақ ауылы, Тәуелсіздік көшесі, 2",
         "ru": "Адрес: Жанааркинский район, с. Талдыбулак, ул. Тәуелсіздік, 2"
       },
-      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4"
+      "mapImage": "assets/ulytau-maps/zhanaarka.png?v=4",
+      "galleryFromBatch": true
     },
     {
       "id": "ulytau-ulytau-20",

@@ -332,7 +332,21 @@ window.KARAGANDA_SCHOOLS = {
         "kk": "Мекенжай: Караганда, даң. ау. Сейфулина 8",
         "ru": "Адрес: Караганда, Ave. v. Сейфулина 8"
       },
-      "image": "assets/optimized/home-fitout-classroom.jpg"
+      "image": "assets/optimized/home-fitout-classroom.jpg",
+      "gallery": [
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/a10a78e3-a1ea-43ac-b755-47127ca14b4c.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/8487b3bb-b97c-4f30-8127-a5781ecc503f.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/00a68d3a-29c0-4659-a305-765224debae8.webp",
+        "assets/karaganda-media/karaganda-karaganda-city-15/after-drive-20261209/14.webp",
+        "assets/karaganda-media/karaganda-karaganda-city-15/after-drive-20261209/15.webp",
+        "assets/karaganda-media/karaganda-karaganda-city-15/after-drive-20261209/16.webp"
+      ],
+      "galleryFromBatch": true,
+      "previousGallery": [
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/a10a78e3-a1ea-43ac-b755-47127ca14b4c.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/8487b3bb-b97c-4f30-8127-a5781ecc503f.webp",
+        "https://aulbilim-media-api.aulbilim.workers.dev/uploads/schools/karaganda/karaganda-karaganda-city-15/00a68d3a-29c0-4659-a305-765224debae8.webp"
+      ]
     },
     {
       "id": "karaganda-karaganda-city-16",
