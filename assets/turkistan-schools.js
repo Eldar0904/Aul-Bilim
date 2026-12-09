@@ -1823,8 +1823,11 @@ window.TURKISTAN_SCHOOLS = {
       "image": "",
       "mapImage": "assets/turkistan-maps/arys.png",
       "cardImage": "",
-      "gallery": [],
-      "youtube": ""
+      "gallery": [
+        "assets/turkistan-media/turkistan-arys-5/after-drive-20261209/12.webp"
+      ],
+      "youtube": "",
+      "galleryFromBatch": true
     },
     {
       "id": "turkistan-sairam-1",

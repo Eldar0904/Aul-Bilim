@@ -858,7 +858,16 @@ window.KARAGANDA_SCHOOLS = {
         "kk": "Мекенжай: Қарағанды облысы, Каркаралин ауданы, ауылы Акжол, көш. М.Мамыраева, құр. 12",
         "ru": "Адрес: Karaganda Region, Каркаралинский district, village Акжол, St. М.Мамыраева, Bldg. 12"
       },
-      "image": "assets/optimized/program-fitout-detail.jpg"
+      "image": "assets/optimized/program-fitout-detail.jpg",
+      "gallery": [
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/30.webp",
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/31.webp",
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/32.webp",
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/33.webp",
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/34.webp",
+        "assets/karaganda-media/karaganda-karkaraly-5/after-drive-20261209/35.webp"
+      ],
+      "galleryFromBatch": true
     },
     {
       "id": "karaganda-karkaraly-6",
